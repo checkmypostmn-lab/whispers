@@ -61,7 +61,7 @@ body{background:var(--night);color:var(--ink);font-family:var(--body);overflow:h
 <button class="snd" id="snd" type="button" aria-label="Дуу">♪ дуу</button>
 <button class="snd lang" id="lang" type="button">EN</button>
 <button class="snd fb" id="fbBtn" type="button">✎ санал</button>
-<a class="snd bk" id="bookLink" href="https://checkmypostmn-lab.github.io/whispers/" target="_blank" rel="noopener">📖 ном</a>
+<a class="snd bk" id="bookLink" href="https://www.amazon.com/dp/B0HQ2Q1VJD" target="_blank" rel="noopener">📖 ном</a>
 <div class="owl" id="owl">Үүүү…</div>
 <div class="toast" id="toast"></div>
 
@@ -128,7 +128,7 @@ function applyStatic(){document.documentElement.lang=LANG;document.title=LANG===
  $("snd").setAttribute("aria-label",T("Дуу"));$("owl").textContent=T("Үүүү…");$("goOut").textContent=T("Гадагш гарах");$("goHome").textContent=T("Гэртээ буцах");
  $("send").textContent=T("Илгээх");$("input").placeholder=T("Бич…");$("input").setAttribute("aria-label",T("Бичих"));$("readTitle").textContent=T("Төөрсөн бодол");$("replyInput").placeholder=T("Хариу бич… (чиний үг үүнтэй нийлнэ)");
  $("replyInput").setAttribute("aria-label",T("Хариу"));document.querySelector("#replyForm .btn").textContent=T("Хариулах");$("closeCard").textContent=T("Хаах");
- $("lang").textContent=LANG==="en"?"МН":"EN";$("fbBtn").textContent=T("✎ санал");$("bookLink").textContent=T("📖 ном");$("fbTitle").textContent=T("Тоглоомд юу нэмэх, засах вэ?");$("fbInput").placeholder=T("Санаагаа бич…");$("fbSend").textContent=T("Илгээх");$("fbClose").textContent=T("Хаах")}
+ $("lang").textContent=LANG==="en"?"МН":"EN";$("fbBtn").textContent=T("✎ санал");$("bookLink").textContent=T("📖 ном");$("fbTitle").textContent=T("Тоглоомд юу нэмэх, засах вэ?");$("fbInput").placeholder=T("Санаагаа бич…");$("fbSend").textContent=T("Илгээх");$("fbClose").textContent=T("Хаах");$("releaseMode").textContent=T("Бодлоо сулла")}
 applyStatic();
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const lerp=(a,b,t)=>a+(b-a)*t;
